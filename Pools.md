@@ -12,21 +12,21 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 9 | DOT-BNB LP | false | 0x0 | 600 | 400
 10 | CAKE-BUSD LP | false | 0x0 | 200 | 400
 11 | CAKE-BNB LP | false | 0x0 | 200 | 400
-12 | PIKACHU | false | 0x0 | 1000 | 0
-13 | BUSD | false | 0x0 | 200 | 400
-14 | WBNB | false | 0x0 | 300 | 400
-15 | EGG | false | 0x0 | 300 | 400
-16 | VIKING | false | 0x0 | 300 | 400
-17 | USDT | false | 0x0 | 100 | 400
-18 | BTCB | false | 0x0 | 200 | 400
-19 | ETH | false | 0x0 | 200 | 400
-20 | DAI | false | 0x0 | 100 | 400
-21 | USDC | false | 0x0 | 100 | 400
-22 | LINK | false | 0x0 | 200 | 400
-23 | DOT | false | 0x0 | 200 | 400
-24 | CAKE | false | 0x0 | 100 | 400
-25 | BSCX | false | 0x0 | 100 | 400
-26 | AUTO | false | 0x0 | 100 | 400
+12 | PIKACHU | true | 0x0 | 1000 | 0
+13 | BUSD | true | 0x0 | 200 | 400
+14 | WBNB | true | 0x0 | 300 | 400
+15 | EGG | true | 0x0 | 300 | 400
+16 | VIKING | true | 0x0 | 300 | 400
+17 | USDT | true | 0x0 | 100 | 400
+18 | BTCB | true | 0x0 | 200 | 400
+19 | ETH | true | 0x0 | 200 | 400
+20 | DAI | true | 0x0 | 100 | 400
+21 | USDC | true | 0x0 | 100 | 400
+22 | LINK | true | 0x0 | 200 | 400
+23 | DOT | true | 0x0 | 200 | 400
+24 | CAKE | true | 0x0 | 100 | 400
+25 | BSCX | true | 0x0 | 100 | 400
+26 | AUTO | true | 0x0 | 100 | 400
 
 ## Allocation
 BP | Multiplicator
