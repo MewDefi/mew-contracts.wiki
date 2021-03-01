@@ -1,7 +1,7 @@
 PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 -|-|-|-|-|-
-0 | PIKACHU-BUSD LP | false | 0x0 | 4000 | 0
-1 | PIKACHU-BNB LP | false | 0x0 | 2400 | 0
+0 | PIKACHU-BUSD LP | false | 0x45b604027262cca499519ef66ed768c43211e0cf | 4000 | 0
+1 | PIKACHU-BNB LP | false | 0x5c2e3fde2a19abb72f6d43d9a8c0940f7d89af20 | 2400 | 0
 2 | BNB-BUSD LP | false | 0x1b96b92314c44b159149f7e0303511fb2fc4774f | 500 | 400
 3 | USDT-BUSD LP | false | 0xc15fa3e22c912a276550f3e5fe3b0deb87b55acd | 500 | 400
 4 | BTCB-BNB LP | false | 0x7561eee90e24f3b348e1087a005f78b4c8453524 | 600 | 400
@@ -12,7 +12,7 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 9 | DOT-BNB LP | false | 0xbcd62661a6b1ded703585d3af7d7649ef4dcdb5c | 600 | 400
 10 | CAKE-BUSD LP | false | 0x0ed8e0a2d99643e1e65cca22ed4424090b8b7458 | 200 | 400
 11 | CAKE-BNB LP | false | 0xa527a61703d82139f8a06bc30097cc9caa2df5a6 | 200 | 400
-12 | PIKACHU | true | 0x0 | 1000 | 0
+12 | PIKACHU | true | 0xd592dfe9e1b687b1d9dbdacf5b9f0789cc9cd584 | 1000 | 0
 13 | BUSD | true | 0xe9e7cea3dedca5984780bafc599bd69add087d56 | 200 | 400
 14 | WBNB | true | 0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c | 300 | 400
 15 | EGG | true | 0xf952fc3ca7325cc27d15885d37117676d25bfda6 | 300 | 400
