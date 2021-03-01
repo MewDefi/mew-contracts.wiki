@@ -9,7 +9,7 @@ We have implemented a perpetual burning mechanism that serves as a mechanism to 
 - A 4% burn fee will be charged at staking
 - 80% of the burn fee will be used to buyback PIKACHU and burn it
 - 10% will be sent to the developer’s address
-- 10% will be held in escrow for Viking Swap, for future projects
+- 10% will be held in escrow for Pikachu Finance, for future projects
 
 ### Security
 - Timelock added to contract at launch
