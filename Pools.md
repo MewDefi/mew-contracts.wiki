@@ -18,6 +18,15 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 15 | EGG | false | 0x0 | 300 | 400
 16 | VIKING | false | 0x0 | 300 | 400
 17 | USDT | false | 0x0 | 100 | 400
+18 | BTCB | false | 0x0 | 200 | 400
+19 | ETH | false | 0x0 | 200 | 400
+20 | DAI | false | 0x0 | 100 | 400
+21 | USDC | false | 0x0 | 100 | 400
+22 | LINK | false | 0x0 | 200 | 400
+23 | DOT | false | 0x0 | 200 | 400
+24 | CAKE | false | 0x0 | 100 | 400
+25 | BSCX | false | 0x0 | 100 | 400
+26 | AUTO | false | 0x0 | 100 | 400
 
 ## Allocation
 BP | Multiplicator
