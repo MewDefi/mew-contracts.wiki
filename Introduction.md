@@ -1,2 +1,0 @@
-Pikachu Finance (PIKACHU) is the next generation of Automated Market Making (AMM) decentralized exchange with a deflationary governance token model. We are your go-to yield farm running on Binance Smart Chain and Pancakeswap exchange, with lots of other features that let you earn tokens.
-As with the current wave of second generation yield farms, the aim is to create a perpetual deflation token, the PIKACHU, with a continual burn mechanism in order to field an environment that can sustain long term gains with consistently high APR for greater earnings.
