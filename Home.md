@@ -12,5 +12,4 @@ We have implemented a perpetual burning mechanism that serves as a mechanism to 
 - 10% will be held in escrow for Pikachu Finance, for future projects
 
 ### Security
-- Timelock added to contract at launch
 - Removed migrator code (inherited from Pancake swap)
