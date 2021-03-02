@@ -29,6 +29,8 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 26 | AUTO | true | 0xa184088a740c695e156f91f5cc086a06bb78b827 | 100 | 400
 27 | ADA | true | 0x3ee2200efb3400fabb9aacf31297cbdd1d435d47 | 100 | 400
 28 | YFI | true | 0x88f1a5ae2a3bf98aeaf342d26b30a79438c9142e | 100 | 400
+29 | VAI | true | 0x4bd17003473389a42daf6a0a729f6fdb328bbbd7 | 100 | 400
+30 | XVS | true | 0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63 | 100 | 400
 
 ## Allocation
 BP | Multiplicator
