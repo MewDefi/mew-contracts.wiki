@@ -28,6 +28,7 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 25 | BSCX | true | 0x5ac52ee5b2a633895292ff6d8a89bb9190451587 | 100 | 400
 26 | AUTO | true | 0xa184088a740c695e156f91f5cc086a06bb78b827 | 100 | 400
 27 | ADA | true | 0x3ee2200efb3400fabb9aacf31297cbdd1d435d47 | 100 | 400
+28 | YFI | true | 0x88f1a5ae2a3bf98aeaf342d26b30a79438c9142e | 100 | 400
 
 ## Allocation
 BP | Multiplicator
