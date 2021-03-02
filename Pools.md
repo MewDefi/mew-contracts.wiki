@@ -34,7 +34,7 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 ~~31~~ | ~~VAI-BUSD~~ | ~~false~~ | ~~0xff17ff314925dff772b71abdff2782bc913b3575~~ | ~~100~~ &rarr; **0** | ~~400~~
 32 | YFII | true | 0x7f70642d88cf1c4a3a7abb072b53b929b653eda5 | 100 | 400
 33 | REEF | true | 0xf21768ccbc73ea5b6fd3c687208a7c2def2d966e | 100 | 400
-34 | SXP | true | 0x574a978c2d0d36d707a05e459466c7a1054f1210 | 100 | 400
+~~34~~ | ~~SXP~~ | ~~true~~ | ~~0x574a978c2d0d36d707a05e459466c7a1054f1210~~ | ~~100~~ &rarr; **0** | ~~400~~
 35 | BDO | true | 0x190b589cf9fb8ddeabbfeae36a813ffb2a702454 | 100 | 400
 
 
