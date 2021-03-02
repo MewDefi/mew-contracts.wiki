@@ -3,7 +3,7 @@ If something happened to the front-end (DDOS) or any issue.
 You can firstly
 - Find the poolID of the pool you have staked.
 
-Goto 9. poolInfo and type 0 to 26 (the actual list is [here](https://github.com/PikachuDefi/pikachu-contracts/wiki/Pools))
+Goto 9. poolInfo and type 0 to 27 (the actual list is [here](https://github.com/PikachuDefi/pikachu-contracts/wiki/Pools))
 
 https://bscscan.com/address/0x0#readContract
 
