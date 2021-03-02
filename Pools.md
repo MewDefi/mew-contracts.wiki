@@ -32,6 +32,11 @@ PID | Name | TokenOnly | Address | AllocationBP | FeeBP
 29 | VAI | true | 0x4bd17003473389a42daf6a0a729f6fdb328bbbd7 | 100 | 400
 30 | XVS | true | 0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63 | 100 | 400
 ~~31~~ | ~~VAI-BUSD~~ | ~~false~~ | ~~0xff17ff314925dff772b71abdff2782bc913b3575~~ | ~~100~~ &rarr; **0** | ~~400~~
+32 | YFII | true | 0x7f70642d88cf1c4a3a7abb072b53b929b653eda5 | 100 | 400
+33 | REEF | true | 0xf21768ccbc73ea5b6fd3c687208a7c2def2d966e | 100 | 400
+34 | SXP | true | 0x574a978c2d0d36d707a05e459466c7a1054f1210 | 100 | 400
+35 | BDO | true | 0x190b589cf9fb8ddeabbfeae36a813ffb2a702454 | 100 | 400
+
 
 ## Allocation
 BP | Multiplicator
