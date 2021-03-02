@@ -5,7 +5,7 @@ You can firstly
 
 Goto 9. poolInfo and type 0 to 28 (the actual list is [here](https://github.com/PikachuDefi/pikachu-contracts/wiki/Pools))
 
-https://bscscan.com/address/0x0#readContract
+https://bscscan.com/address/0x8881C9E351482dDf0F3186A33fb40E28c0a52A26#readContract
 
 - Click onto the LP Address
 
@@ -23,4 +23,4 @@ https://bscscan.com/address/0x0#readContract
 
 Goto 4. Enter the pool ID that you want to withdraw
 
-https://bscscan.com/address/0x0#writeContract
+https://bscscan.com/address/0x8881C9E351482dDf0F3186A33fb40E28c0a52A26#writeContract
