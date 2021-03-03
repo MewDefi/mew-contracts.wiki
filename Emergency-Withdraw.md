@@ -3,7 +3,7 @@ If something happened to the front-end (DDOS) or any issue.
 You can firstly
 - Find the poolID of the pool you have staked.
 
-Goto 9. poolInfo and type 0 to 28 (the actual list is [here](https://github.com/MewDefi/mew-contracts/wiki/Pools))
+Goto 9. poolInfo and type 0 to 60 (the actual list is [here](https://github.com/MewDefi/mew-contracts/wiki/Pools))
 
 https://bscscan.com/address/0x8881C9E351482dDf0F3186A33fb40E28c0a52A26#readContract
 
