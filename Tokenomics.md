@@ -13,6 +13,5 @@
 - 4% burn fee will be charged at staking.
 
 ## Burn:
-- 80% of the burn fee will be used to buyback MEW and burn it
-- 10% will be sent to the developer’s address
-- 10% will be held in escrow for Mew Finance, for future projects
+- 75% of the burn fee will be used to buyback MEW and burn it
+- 25% will be sent to the developer’s address
