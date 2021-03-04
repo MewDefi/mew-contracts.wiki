@@ -10,7 +10,7 @@
 - 9.09% will be sent to the developer’s address for marketing, dev payout, and to fund future partnership & development (we inherited this model from Goose Finance).
 
 ## Deflationary Mechanics:
-- 4% burn fee will be charged at staking.
+- 5% burn fee will be charged at staking.
 
 ## Burn:
 - 75% of the burn fee will be used to buyback MEW and burn it
