@@ -1,2 +1,0 @@
-- MEW: https://bscscan.com/address/0xd592dfe9e1b687b1d9dbdacf5b9f0789cc9cd584
-- MasterChef: https://bscscan.com/address/0x8881C9E351482dDf0F3186A33fb40E28c0a52A26
