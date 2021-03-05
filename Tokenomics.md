@@ -1,6 +1,6 @@
 ## Token Details
 - Ticker: MEW
-- Contract address:
+- Contract address: 0x9b5716Bc0c5853EA54BbFC9d7e2f6d6Ffc123FCF
 - Chain: Binance Smart Chain (BEP-20)
 - Supply: Unlimited
 
