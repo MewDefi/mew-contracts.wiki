@@ -8,9 +8,8 @@ As with the current wave of second generation yield farms, the aim is to create 
 We have implemented a perpetual burning mechanism that serves as a mechanism to ensure that MEW is kept consistently high. In particular:
 
 - A 5% burn fee will be charged at staking
-- 80% of the burn fee will be used to buyback MEW and burn it
-- 10% will be sent to the developer’s address
-- 10% will be held in escrow for Mew Finance, for future projects
+- 75% of the burn fee will be used to buyback MEW and burn it
+- 25% will be sent to the developer’s address
 
 ### Security
 Removed migrator code (inherited from Pancake swap)
